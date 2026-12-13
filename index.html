@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2ede3" />
+    <meta name="description" content="Sahumerios Bangladesh, hornitos y conos cascada en La Plata, Buenos Aires. Elegí tus productos y coordiná tu envío por WhatsApp." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Cami Lunar" />
+    <meta property="og:title" content="Sahumerios, hornitos y conos en La Plata | Cami Lunar" />
+    <meta property="og:description" content="Sahumerios Bangladesh, hornitos y conos cascada. Coordiná tu pedido y envío en La Plata por WhatsApp." />
+    <meta name="twitter:card" content="summary" />
+    <title>Sahumerios, hornitos y conos en La Plata | Cami Lunar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Serif+Display:ital@0;1&family=Oi&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=3" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Cami Lunar",
+        "description": "Venta de sahumerios Bangladesh, hornitos y conos cascada, con envíos coordinados en La Plata.",
+        "telephone": "+5492215646612",
+        "areaServed": [
+          { "@type": "City", "name": "La Plata" },
+          { "@type": "AdministrativeArea", "name": "Buenos Aires, Argentina" }
+        ],
+        "currenciesAccepted": "ARS",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Sahumerios, hornitos y conos cascada",
+          "description": "Aromas y accesorios para sahumar, con envíos coordinados en La Plata."
+        }
+      }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#" aria-label="Cami Lunar inicio">
+        <svg class="brand-mark" viewBox="0 0 38 38" aria-hidden="true">
+          <circle cx="19" cy="19" r="13" fill="none" stroke="currentColor" stroke-width="1" />
+          <circle cx="24" cy="15" r="10" fill="#f2ede3" />
+          <path d="M19 31c-4-3-6-7-6-12" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" />
+        </svg>
+        <span>Cami Lunar</span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a class="active" href="#catalogo">Catálogo</a>
+        <a href="#envios">Envíos</a>
+        <a href="#nosotros">Nosotros</a>
+      </nav>
+      <button class="cart-button" id="cartButton" type="button" aria-label="Abrir carrito" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1" fill="currentColor"/><circle cx="18" cy="20" r="1" fill="currentColor"/></svg>
+        <span class="cart-label">Carrito</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Sahumerios, hornitos y conos · La Plata, Buenos Aires</p>
+          <h1>Aromas y objetos<br /><em>para cada <span class="hero-accent">ritual</span></em></h1>
+          <p class="hero-lead">Sahumerios Bangladesh, hornitos y conos cascada para acompañar tus momentos. Elegí tus productos y coordiná el envío por WhatsApp.</p>
+          <a class="hero-cta" href="#catalogo">Explorá el catálogo <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="hero-note">
+          <span class="hero-note-icon" aria-hidden="true">✳</span>
+          <p>Envíos coordinados<br /><strong>en La Plata</strong></p>
+          <a href="#envios">Ver cómo comprar</a>
+        </aside>
+      </section>
+
+      <section class="catalog-section" id="catalogo">
+        <div class="section-intro">
+          <div>
+            <p class="eyebrow">Encontrá tu fragancia</p>
+            <h2>Aromas y objetos para tus rituales</h2>
+          </div>
+          <p>Elegí tus aromas y accesorios. Confirmamos disponibilidad y envío por WhatsApp.</p>
+        </div>
+        <div class="toolbar">
+          <div class="filters" id="filters" aria-label="Filtrar por categoría"></div>
+          <span class="counter" id="counter"></span>
+        </div>
+        <div class="catalog-grid" id="catalogGrid" aria-live="polite">
+          <div class="loading">Preparando el catálogo…</div>
+        </div>
+      </section>
+
+      <section class="shipping-section" id="envios">
+        <div class="shipping-copy">
+          <p class="eyebrow">Compra local</p>
+          <h2>Tu pedido, cerca de casa.</h2>
+          <p>Hacemos envíos en La Plata. Elegí tus aromas y escribinos para coordinar la entrega y consultar el costo según tu zona.</p>
+          <a class="shipping-cta" href="https://wa.me/5492215646612?text=Hola%2C%20quiero%20consultar%20por%20env%C3%ADos%20en%20La%20Plata." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+        </div>
+        <div class="shipping-steps">
+          <article><span>01</span><p>Elegí sahumerios, hornitos o conos cascada.</p></article>
+          <article><span>02</span><p>Seleccioná la presentación y cantidad que prefieras.</p></article>
+          <article><span>03</span><p>Coordinamos el envío por WhatsApp.</p></article>
+        </div>
+      </section>
+
+      <section class="about" id="nosotros">
+        <p>En Cami Lunar creemos en el poder de los aromas para transformar el ambiente y acompañar cada momento.</p>
+        <span>Sahumerios, hornitos y conos en La Plata · Buenos Aires</span>
+      </section>
+    </main>
+
+    <a class="whatsapp-float" href="https://wa.me/5492215646612?text=Hola%2C%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" aria-label="Escribinos por WhatsApp">
+      <img src="./imagenes/whatsapp-svgrepo-com.svg" alt="" />
+    </a>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <dialog class="cart-dialog" id="cartDialog" aria-labelledby="cartTitle">
+      <div class="cart-panel">
+        <div class="cart-header">
+          <h2 id="cartTitle">Tu pedido</h2>
+          <button class="cart-close" id="closeCartButton" type="button" aria-label="Cerrar carrito">×</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+          <p class="cart-total" id="cartTotal">Total: $0</p>
+          <button class="whatsapp-button" id="sendOrderButton" type="button" disabled>Enviar pedido por WhatsApp</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js" defer></script>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
