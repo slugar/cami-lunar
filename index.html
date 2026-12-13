@@ -6,18 +6,29 @@
     <meta name="theme-color" content="#f2ede3" />
     <meta name="description" content="Sahumerios Bangladesh, hornitos y conos cascada en La Plata, Buenos Aires. Elegí tus productos y coordiná tu envío por WhatsApp." />
     <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://slugar.github.io/cami-lunar/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_AR" />
     <meta property="og:site_name" content="Cami Lunar" />
-    <meta property="og:title" content="Sahumerios, hornitos y conos en La Plata | Cami Lunar" />
-    <meta property="og:description" content="Sahumerios Bangladesh, hornitos y conos cascada. Coordiná tu pedido y envío en La Plata por WhatsApp." />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:url" content="https://slugar.github.io/cami-lunar/" />
+    <meta property="og:title" content="Hacé tu pedido por la web | Cami Lunar" />
+    <meta property="og:description" content="Elegí tus sahumerios, hornitos y conos cascada, y coordiná el envío en La Plata por WhatsApp." />
+    <meta property="og:image" content="https://slugar.github.io/cami-lunar/imagenes/share-preview.jpg" />
+    <meta property="og:image:secure_url" content="https://slugar.github.io/cami-lunar/imagenes/share-preview.jpg" />
+    <meta property="og:image:alt" content="Cami Lunar: Hacé tu pedido por la web. Sahumerios, hornitos y conos en La Plata." />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hacé tu pedido por la web | Cami Lunar" />
+    <meta name="twitter:description" content="Elegí tus sahumerios, hornitos y conos cascada, y coordiná el envío en La Plata por WhatsApp." />
+    <meta name="twitter:image" content="https://slugar.github.io/cami-lunar/imagenes/share-preview.jpg" />
     <title>Sahumerios, hornitos y conos en La Plata | Cami Lunar</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Serif+Display:ital@0;1&family=Oi&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css?v=4" />
+    <link rel="stylesheet" href="./styles.css?v=5" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -54,6 +65,11 @@
         <a href="#envios">Envíos</a>
         <a href="#nosotros">Nosotros</a>
       </nav>
+      <label class="catalog-search nav-search">
+        <span class="sr-only">Buscar productos</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <input id="catalogSearch" type="search" placeholder="Buscar..." autocomplete="off" />
+      </label>
       <button class="cart-button" id="cartButton" type="button" aria-label="Abrir carrito" aria-haspopup="dialog">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1" fill="currentColor"/><circle cx="18" cy="20" r="1" fill="currentColor"/></svg>
         <span class="cart-label">Carrito</span>
@@ -85,11 +101,6 @@
           <p>Elegí tus aromas y accesorios. Confirmamos disponibilidad y envío por WhatsApp.</p>
         </div>
         <div class="toolbar">
-          <label class="catalog-search">
-            <span class="sr-only">Buscar productos</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-            <input id="catalogSearch" type="search" placeholder="Buscar aromas y productos" autocomplete="off" />
-          </label>
           <div class="filters" id="filters" aria-label="Filtrar por categoría"></div>
           <span class="counter" id="counter"></span>
         </div>
