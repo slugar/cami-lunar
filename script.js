@@ -4,12 +4,14 @@ const WHATSAPP_PHONE = "5492215646612";
 const state = {
   products: [],
   activeCategory: "Todos",
+  searchQuery: "",
   cart: new Map(),
 };
 
 const grid = document.getElementById("catalogGrid");
 const filters = document.getElementById("filters");
 const counter = document.getElementById("counter");
+const searchInput = document.getElementById("catalogSearch");
 const toast = document.getElementById("toast");
 const cartButton = document.getElementById("cartButton");
 const cartCount = document.getElementById("cartCount");
@@ -22,6 +24,10 @@ const sendOrderButton = document.getElementById("sendOrderButton");
 cartButton.addEventListener("click", () => cartDialog.showModal());
 closeCartButton.addEventListener("click", () => cartDialog.close());
 sendOrderButton.addEventListener("click", sendWhatsAppOrder);
+searchInput.addEventListener("input", () => {
+  state.searchQuery = searchInput.value;
+  render();
+});
 
 function normalizeKey(value) {
   return String(value || "")
@@ -121,11 +127,29 @@ function render() {
     });
   });
 
-  const visible = state.activeCategory === "Todos"
-    ? state.products
-    : state.products.filter((product) => product.category === state.activeCategory);
+  const searchTerms = state.searchQuery
+    .trim()
+    .split(/\s+/)
+    .map(normalizeKey)
+    .filter(Boolean);
+  const visible = state.products.filter((product) => {
+    const matchesCategory = state.activeCategory === "Todos" || product.category === state.activeCategory;
+    const searchableText = normalizeKey([
+      product.name,
+      product.scent,
+      product.category,
+      product.description,
+      product.availability,
+    ].join(" "));
+    return matchesCategory && searchTerms.every((term) => searchableText.includes(term));
+  });
 
   counter.textContent = `${visible.length} ${visible.length === 1 ? "producto" : "productos"}`;
+  if (!visible.length) {
+    grid.innerHTML = '<p class="empty-results">No encontramos productos. Probá con otro aroma o término.</p>';
+    return;
+  }
+
   grid.innerHTML = visible.map((product, index) => {
     const isIncense = Boolean(product.scent) && /sahumerios/i.test(product.category);
     const title = isIncense ? product.scent : product.name;

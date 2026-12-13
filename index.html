@@ -17,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Serif+Display:ital@0;1&family=Oi&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css?v=3" />
+    <link rel="stylesheet" href="./styles.css?v=4" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -85,6 +85,11 @@
           <p>Elegí tus aromas y accesorios. Confirmamos disponibilidad y envío por WhatsApp.</p>
         </div>
         <div class="toolbar">
+          <label class="catalog-search">
+            <span class="sr-only">Buscar productos</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <input id="catalogSearch" type="search" placeholder="Buscar aromas y productos" autocomplete="off" />
+          </label>
           <div class="filters" id="filters" aria-label="Filtrar por categoría"></div>
           <span class="counter" id="counter"></span>
         </div>
